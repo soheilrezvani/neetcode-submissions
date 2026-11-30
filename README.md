@@ -5,8 +5,8 @@ My solutions to problems from [NeetCode](https://neetcode.io), synced automatica
 I use this repo to keep my data structures and algorithms skills sharp and to practice clear, efficient problem-solving, the same skills I use when designing SDKs and working on performance-critical Android code.
 
 ## 📊 Progress
-- **Problems solved:** <31>
-- **Main language:** <Kotlin / Java / Python>
+- **Problems solved:** 31
+- **Main language:** Kotlin
 - **Following:** Blind 75 
 
 ## 📚 Topics covered
